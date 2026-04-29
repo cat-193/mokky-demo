@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Mokky.dev Demo</title>
+	<link rel="shortcut icon" type="image/jpeg" href="logo.jpg">
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<div class="container">
+		<header class="header">
+			<div class="header__box">
+				<img class="header__logo" src="logo.jpg" alt="">
+				<h1 class="header__title">Mokky.dev</h1>
+			</div>
+			<p class="header__text">
+				Регистрация, Авторизация, Фильтрация, Сортировка, Пагинация
+			</p>
+		</header>
+
+		<section class="auth-section" id="authSection">
+			<div class="auth-section__forms">
+				<form class="auth-section__form form" id="registerForm">
+					<h3 class="form__title">Регистрация</h3>
+					<div class="form__group">
+						<label class="form__label">Email:</label>
+						<input class="form__input" type="email" id="regEmail" required>
+					</div>
+					<div class="form__group">
+						<label class="form__label">Пароль:</label>
+						<input class="form__input" type="password" id="regPassword" required>
+					</div>
+					<div class="form__group">
+						<label class="form__label">Имя:</label>
+						<input class="form__input" type="text" id="regName" required>
+					</div>
+					<button class="site-button" type="submit">Зарегистрироваться</button>
+				</form>
+
+				<form class="auth-section__form form" id="loginForm">
+					<h3 class="form__title">Вход</h3>
+					<div class="form__group">
+						<label class="form__label">Email:</label>
+						<input class="form__input" type="email" id="loginEmail" required>
+					</div>
+					<div class="form__group">
+						<label class="form__label">Пароль:</label>
+						<input class="form__input" type="password" id="loginPassword" required>
+					</div>
+					<button class="site-button" type="submit">Войти</button>
+				</form>
+			</div>
+
+		</section>
+
+		<div id="messages" class="messages"></div>
+	</div>
+	<script type="module" src="js/js-auth/app.js"></script>
+</body>
+
+</html>

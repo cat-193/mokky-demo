@@ -1,0 +1,1 @@
+export const API_URL = 'https://516d2d6ca532856e.mokky.dev';
